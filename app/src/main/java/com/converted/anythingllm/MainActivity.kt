@@ -67,7 +67,7 @@ fun ChatScreen() {
                         Text(
                             text = it,
                             modifier = Modifier.padding(12.dp),
-                            style = MaterialTheme.colorScheme.bodyLarge
+                            style = MaterialTheme.typography.bodyLarge
                         )
                     }
                 }
